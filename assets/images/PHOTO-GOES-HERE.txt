@@ -1,0 +1,1 @@
+When you send your couple photo, place the final social preview image here as og-image.jpg (1200 x 630 recommended). Then update the absolute og:image URL after deployment. The current preview artwork is a temporary placeholder.
